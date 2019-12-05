@@ -1,2 +1,2 @@
-#Swagger Explorer for Visual Studio Code
+# Swagger Explorer for Visual Studio Code
 
